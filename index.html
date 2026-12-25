@@ -10,15 +10,42 @@
   <body>
     <a class="skip-link" href="#main">Skip to activity</a>
     <header class="site-header">
-      <p class="eyebrow">Numbers &amp; Probability</p>
-      <h1>Probability Quest</h1>
+      <div class="top-bar">
+        <div>
+          <p class="eyebrow">Numbers &amp; Probability</p>
+          <h1>Probability Quest</h1>
+        </div>
+        <button id="home-button" type="button" class="button-secondary">Activity menu</button>
+      </div>
+      <details class="support-panel">
+        <summary>Learning supports</summary>
+        <div class="support-content">
+          <p>Change these anytime. Your choices are saved on this device.</p>
+          <div class="support-grid">
+            <label class="check-label"><input id="large-text" type="checkbox" data-setting="largeText"> Larger text</label>
+            <label class="check-label"><input id="high-contrast" type="checkbox" data-setting="highContrast"> Higher contrast</label>
+            <label class="check-label"><input id="reduced-motion" type="checkbox" data-setting="reducedMotion"> Reduce motion</label>
+            <label class="check-label"><input id="auto-read" type="checkbox" data-setting="autoRead"> Read new questions aloud</label>
+            <label class="select-label" for="support-level">Support level
+              <select id="support-level" data-setting="support">
+                <option value="guided">Guided: steps and hints shown</option>
+                <option value="core">Core: hints when I ask</option>
+                <option value="stretch">Stretch: harder questions</option>
+              </select>
+            </label>
+          </div>
+          <div class="button-row support-actions">
+            <button id="read-page" type="button" class="button-secondary">Read this page aloud</button>
+            <button id="reset-progress" type="button" class="text-button">Reset progress</button>
+          </div>
+        </div>
+      </details>
     </header>
-    <main id="main" class="app-shell">
-      <section id="app" aria-live="polite">
-        <h2>Welcome</h2>
-        <p>Loading your activity…</p>
-      </section>
+    <main id="main" class="app-shell" tabindex="-1">
+      <section id="app"></section>
+      <noscript><p class="card">This game needs JavaScript. Please enable it or ask someone for help.</p></noscript>
     </main>
+    <div id="announcer" class="visually-hidden" role="status" aria-live="polite" aria-atomic="true"></div>
     <script type="module" src="./src/app.js"></script>
   </body>
 </html>
