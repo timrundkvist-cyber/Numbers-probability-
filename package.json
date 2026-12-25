@@ -1,0 +1,11 @@
+{
+  "name": "numbers-probability",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "test": "node --test",
+    "check": "node --check src/app.js && node --check src/game.js && node --check server.mjs"
+  }
+}
